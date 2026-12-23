@@ -1,6 +1,6 @@
 import streamlit as st
 
-st.title("CORAÇÃO DO KAUÃ KALLENSQ)
+st.title("CORAÇÃO DO KAUÃ KALLENSQ")
 
 st.write("SEJA BEM-VINDA AO CORAÇÃO DO KLQ!")
 st.write("Hoje faremos uma entrevista muito especial!!!")
