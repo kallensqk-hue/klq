@@ -17,5 +17,5 @@ if st.button("Entrar"):
         st.image("c39e928e-6660-41ea-aeda-dfe7a780005f.jpg")
 
     else:
-        st.error("SAIA DAQUI!!!! 😂")
+        st.error("SAI DAQUI CARALHO!!!!")
         st.image("download.png")
