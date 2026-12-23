@@ -18,4 +18,4 @@ if st.button("Entrar"):
 
     else:
         st.error("SAIA DAQUI!!!! 😂")
-        st.image("foto_else.jpg", caption="Olha quem você não é! ❤️")
+        st.image("foto_else.jpg")
